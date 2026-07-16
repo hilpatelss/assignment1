@@ -1,30 +1,38 @@
 # Basic Python exercises demonstration
-print('1.  Basic Arithmetic Operations')
-
+import time
+print('+-------------------------------------+')
+print('| 1.  Basic Arithmetic Operations     |')
+print('+-------------------------------------+\n')
 a=25
 b=7
+print(f'a = {a} \nb = {b}')
+print(f'a+b = {a+b}')
+print(f'a-b = {a-b}')
+print(f'a*b = {a*b}')
+print(f'a/b = {a/b}')
+print(f'a//b = {a//b}')
+print(f'a%b = {a%b}')
+print(f'a**b = {a**b}')
 
-print(a+b)
-print(a-b)
-print(a*b)
-print(a/b)
-print(a//b)
-print(a%b)
-print(a**b)
-print('-------------------------------------')
 
-print('2. Rectangle Area Comparison')
+print('\n+-------------------------------------+')
+print('| 2. Rectangle Area Comparison        |')
+print('+-------------------------------------+\n')
 length1 = 12
 breadth1 = 8
 
 length2 = 15
 breadth2 = 6
 
-print(length1*breadth1)
-print(length2*breadth2)
-print('-------------------------------------')
+print(f'length1 = 12 \nbreadth1 = 8')
+print(f'length1*breadth1 = {length1*breadth1}\n')
+print(f'length2 = 15 \nbreadth2 = 6')
+print(f'length2*breadth2 = {length1*breadth2}\n')
 
-print('3.Even or Odd')
+
+print('\n+-------------------------------------+')
+print('| 3.Even or Odd                       |')
+print('+-------------------------------------+\n')
 
 num = 57
 
@@ -33,8 +41,9 @@ if(num%2):
 else:
     print('even')
 
-print('-----------------------------------')
-print('4. Swap Numbers')
+print('\n+-------------------------------------+')
+print('| 4. Swap Numbers                     |')
+print('+-------------------------------------+\n')
 x = 45
 y = 18
 x = x+y
@@ -43,8 +52,9 @@ print(f' y is {y}')
 x = x-y
 print(f' X is {x}')
 
-print('-----------------------------------')
-print(' 5. Student Eligibility')
+print('\n+-------------------------------------+')
+print('| 5. Student Eligibility              |')
+print('+-------------------------------------+\n')
 
 age = 19
 percentage = 72
@@ -54,8 +64,9 @@ if(age >=17 and percentage>=60 ):
 else:
     print('not eligible for admission ')
 
-print('-----------------------------------')
-print('6. Largest of Three Numbers')
+print('\n+-------------------------------------+')
+print('| 6. Largest of Three Numbers         |')
+print('+-------------------------------------+\n')
 a = 78
 b = 92
 c = 65
@@ -67,8 +78,9 @@ elif(b>a and b>c):
 else:
     print(c)
     
-print('-----------------------------------')
-print('7. Leap Year')    
+print('\n+-------------------------------------+')
+print('| 7. Leap Year                        |')    
+print('+-------------------------------------+\n')
 year = 2028
 if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
    print(f"{year} is a Leap Year")
@@ -76,8 +88,9 @@ else:
    print(f"{year} is Not a Leap Year")
 
 
-print('-----------------------------------')
-print('8. Electricity Bill Discount')  
+print('\n+-------------------------------------+')
+print('| 8. Electricity Bill Discount        |')  
+print('+-------------------------------------+\n')
 
 bill = 6400
 premium_customer = True
@@ -86,8 +99,9 @@ if(bill > 5000 or premium_customer == True):
     print(bill * .85)
 
 
-print('-----------------------------------')
-print('9. Voting Eligibility')  
+print('\n+-------------------------------------+')
+print('| 9. Voting Eligibility               |')  
+print('+-------------------------------------+\n')
 
 age = 22
 citizen = True
@@ -96,8 +110,9 @@ if(age > 5000 or citizen  == True):
 else:
      print('not eligible to vote.')
   
-print('-----------------------------------')
-print('10. Number Classification')  
+print('\n+-------------------------------------+')
+print('| 10. Number Classification           |')  
+print('+-------------------------------------+\n')
 
 num = -45
 
@@ -108,8 +123,9 @@ elif(num<0):
 else:
     print('Zero')
     
-print('-----------------------------------')
-print('11. Salary Bonus') 
+print('\n+-------------------------------------+')
+print('| 11. Salary Bonus                    |') 
+print('+-------------------------------------+\n')
 
 salary = 50000
 experience = 6
@@ -125,22 +141,25 @@ else:
     salary*1.05
     print(salary)
     
-print('-----------------------------------')
-print('12. Login Verification') 
+print('\n+-------------------------------------+')
+print('| 12. Login Verification              |') 
+print('+-------------------------------------+\n')
 
-# username = input('enter username :')
-# password = input('enter password :')
+username = "admin"
+password = "python123"
 
-# if(username == "admin"):
-#     if(password == "python123"):
-#         print('login is successfully')
-#     else:
-#         print('wrong password')
-# else:
-#     print('wrong username')
+if(username == "admin"):
+    if(password == "python123"):
+        print('login is successfully')
+    else:
+        print('wrong password')
+else:
+    print('wrong username')
 
-print('-----------------------------------')
-print('13. Triangle Checker') 
+
+print('\n+-------------------------------------+')
+print('| 13. Triangle Checker                |') 
+print('+-------------------------------------+\n')
 
 a = 8
 b = 8
@@ -151,8 +170,9 @@ if (a + b > c and a + c > b and  b + c > a):
 else:
     print(" Not a Right Triangle")
 
-print('-----------------------------------')
-print('14. Shopping Discount') 
+print('\n+-------------------------------------+')
+print('| 14. Shopping Discount               |') 
+print('+-------------------------------------+\n')
 
 purchase = 6200
 member = False
@@ -166,8 +186,9 @@ elif(purchase >2000 ):
 else:
     print(f'final payable amount:{purchase}')
 
-print('-----------------------------------')
-print('15. Divisibility Checker') 
+print('\n+-------------------------------------+')
+print('| 15. Divisibility Checker            |') 
+print('+-------------------------------------+\n')
 
 num = 84
 
@@ -182,8 +203,9 @@ else:
     else:
         print('Divisible by Neither')
 
-print('-----------------------------------')
-print('16. Bitwise Operations') 
+print('\n+-------------------------------------+')
+print('| 16. Bitwise Operations              |') 
+print('+-------------------------------------+\n')
 
 a = 25
 b = 18
@@ -196,8 +218,9 @@ print(f'a Left Shift (2): {a << 2}')
 print(f'a Right Shift (1): {a >> 1}')
 
 
-print('-----------------------------------')
-print('17. Permission Checker') 
+print('\n+-------------------------------------+')
+print('| 17. Permission Checker              |') 
+print('+-------------------------------------+\n')
 
 is_admin = False
 is_staff = True
@@ -213,8 +236,9 @@ if not (is_admin or is_staff or subscription ):
     print('No Access')
 
 
-print('-----------------------------------')
-print('18. Loan Approval')
+print('\n+-------------------------------------+')
+print('| 18. Loan Approval                   |')
+print('+-------------------------------------+\n')
 
 salary = 55000
 credit_score = 720
@@ -231,8 +255,9 @@ else:
     if (existing_loan):
         print('you have existing loan')
 
-print('-----------------------------------')
-print('19. Number Relationship Analyzer') 
+print('\n+-------------------------------------+')
+print('| 19. Number Relationship Analyzer    |') 
+print('+-------------------------------------+\n')
 
 a = 36
 b = 12
@@ -254,8 +279,9 @@ elif (a%2==1 and b%2==1):
 else:
     print('exactly one is even')
 
-print('-----------------------------------')
-print('19. Number Relationship Analyzer') 
+print('\n+-------------------------------------+')
+print('| 20. Employee Performance Evaluation |') 
+print('+-------------------------------------+\n')
 
 # Employee Performance Evaluation
 
