@@ -1,3 +1,4 @@
+# Basic Python exercises demonstration
 print('1.  Basic Arithmetic Operations')
 
 a=25
@@ -127,4 +128,181 @@ else:
 print('-----------------------------------')
 print('12. Login Verification') 
 
+# username = input('enter username :')
+# password = input('enter password :')
 
+# if(username == "admin"):
+#     if(password == "python123"):
+#         print('login is successfully')
+#     else:
+#         print('wrong password')
+# else:
+#     print('wrong username')
+
+print('-----------------------------------')
+print('13. Triangle Checker') 
+
+a = 8
+b = 8
+c = 8
+
+if (a + b > c and a + c > b and  b + c > a):
+        print(" Right Triangle")
+else:
+    print(" Not a Right Triangle")
+
+print('-----------------------------------')
+print('14. Shopping Discount') 
+
+purchase = 6200
+member = False
+
+if(purchase >5000 and member ==True):
+    print(f'final payable amount:{purchase*0.8}')
+elif(purchase >5000 ):
+    print(f'final payable amount:{purchase*0.9}')
+elif(purchase >2000 ):
+    print(f'final payable amount:{purchase*0.95}')
+else:
+    print(f'final payable amount:{purchase}')
+
+print('-----------------------------------')
+print('15. Divisibility Checker') 
+
+num = 84
+
+if ( num%2 == 0 and num%7 == 0 ):
+    print('Divisible by both 2 and 7')
+else:
+    if ( num%2 == 0 or num%7 == 0 ):
+        if ( num%7 == 0 ):
+            print('Divisible by 7')
+        if ( num%2 == 0 ):
+            print('Divisible by 2')
+    else:
+        print('Divisible by Neither')
+
+print('-----------------------------------')
+print('16. Bitwise Operations') 
+
+a = 25
+b = 18
+
+print(f'a AND b is: {a & b}')
+print(f'a OR b is: {a | b}')
+print(f'a XOR b is: {a ^ b}')
+print(f'NOT a is: { ~a }')
+print(f'a Left Shift (2): {a << 2}')
+print(f'a Right Shift (1): {a >> 1}')
+
+
+print('-----------------------------------')
+print('17. Permission Checker') 
+
+is_admin = False
+is_staff = True
+subscription = True
+
+if(is_admin):
+    print('Full Access')
+if(is_staff):
+    print('Partial Access')
+elif(subscription):
+    print('Limited Access')
+if not (is_admin or is_staff or subscription ):
+    print('No Access')
+
+
+print('-----------------------------------')
+print('18. Loan Approval')
+
+salary = 55000
+credit_score = 720
+existing_loan = False
+
+if(salary>50000 and credit_score>600 and not existing_loan):
+    print('loan is approved')
+else:
+    print('loan is rejected because :')
+    if(salary<=50000):
+        print('salary is less then 50000')
+    if(credit_score<=600):
+        print('credit score is less then 600')
+    if (existing_loan):
+        print('you have existing loan')
+
+print('-----------------------------------')
+print('19. Number Relationship Analyzer') 
+
+a = 36
+b = 12
+
+print('the Number Relationship is :')
+
+if(a == b):
+    print('a and b are equal')
+else:
+    print(f'{ f'a({a})' if a>b else f'b({b})' } number is greater')
+
+if(a%b==0 or b%a==0):
+    print(f'{ f'a({a})' if a%b==0 else f'b({b})' } multiple of { f'a ({a})' if not a%b==0 else f'b({b})' } ')
+
+if(a%2==0 and b%2==0):
+    print('both are even')
+elif (a%2==1 and b%2==1):
+    print('both are odd')
+else:
+    print('exactly one is even')
+
+print('-----------------------------------')
+print('19. Number Relationship Analyzer') 
+
+# Employee Performance Evaluation
+
+employee = "Aman"
+salary = 68000
+experience = 7
+rating = 5
+attendance = 95
+
+# Promotion Eligibility
+if experience >= 5 and rating >= 4 and attendance >= 90:
+    promotion = "Eligible"
+else:
+    promotion = "Not Eligible"
+
+# Bonus Percentage
+if rating == 5:
+    bonus_percentage = 20
+elif rating == 4:
+    bonus_percentage = 15
+elif rating == 3:
+    bonus_percentage = 10
+else:
+    bonus_percentage = 5
+
+# Bonus Amount
+bonus_amount = salary * bonus_percentage / 100
+
+# Final Salary
+final_salary = salary + bonus_amount
+
+# Star Performer
+if rating == 5 and attendance >= 95:
+    star_performer = "Yes"
+else:
+    star_performer = "No"
+
+# Output
+print("Employee Name:", employee)
+print("Salary: ₹", salary)
+print("Experience:", experience, "Years")
+print("Rating:", rating)
+print("Attendance:", attendance, "%")
+print()
+
+print("Promotion Eligibility:", promotion)
+print("Bonus Percentage:", bonus_percentage, "%")
+print("Bonus Amount: ₹", bonus_amount)
+print("Final Salary: ₹", final_salary)
+print("Star Performer:", star_performer)
