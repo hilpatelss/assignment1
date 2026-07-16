@@ -202,6 +202,7 @@ else:
             print('Divisible by 2')
     else:
         print('Divisible by Neither')
+        
 
 print('\n+-------------------------------------+')
 print('| 16. Bitwise Operations              |') 
