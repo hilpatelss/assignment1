@@ -283,19 +283,18 @@ print('\n+-------------------------------------+')
 print('| 20. Employee Performance Evaluation |') 
 print('+-------------------------------------+\n')
 
-# Employee Performance Evaluation
 
 employee = "Aman"
 salary = 68000
 experience = 7
 rating = 5
 attendance = 95
-
-# Promotion Eligibility
-if experience >= 5 and rating >= 4 and attendance >= 90:
-    promotion = "Eligible"
-else:
-    promotion = "Not Eligible"
+print("Employee Name:", employee)
+print("Salary: ₹", salary)
+print("Experience:", experience, "Years")
+print("Rating:", rating)
+print("Attendance:", attendance, "%\n")
+print(f'Promotion Eligibility: {"Eligible" if experience >= 5 and rating >= 4 and attendance >= 90 else "Not Eligible" }' )
 
 # Bonus Percentage
 if rating == 5:
@@ -307,28 +306,7 @@ elif rating == 3:
 else:
     bonus_percentage = 5
 
-# Bonus Amount
-bonus_amount = salary * bonus_percentage / 100
-
-# Final Salary
-final_salary = salary + bonus_amount
-
-# Star Performer
-if rating == 5 and attendance >= 95:
-    star_performer = "Yes"
-else:
-    star_performer = "No"
-
-# Output
-print("Employee Name:", employee)
-print("Salary: ₹", salary)
-print("Experience:", experience, "Years")
-print("Rating:", rating)
-print("Attendance:", attendance, "%")
-print()
-
-print("Promotion Eligibility:", promotion)
-print("Bonus Percentage:", bonus_percentage, "%")
-print("Bonus Amount: ₹", bonus_amount)
-print("Final Salary: ₹", final_salary)
-print("Star Performer:", star_performer)
+print(f'Bonus Percentage: {bonus_percentage}%')
+print(f'Bonus Amount: ₹ {salary * bonus_percentage / 100}')
+print(f'Final Salary: ₹{(salary * bonus_percentage / 100)+ salary}')
+print(f'Star Performer:{ "Yes" if rating == 5 and attendance >= 95 else "No"}')
