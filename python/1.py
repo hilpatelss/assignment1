@@ -3,6 +3,7 @@ import time
 print('+-------------------------------------+')
 print('| 1.  Basic Arithmetic Operations     |')
 print('+-------------------------------------+\n')
+
 a=25
 b=7
 print(f'a = {a} \nb = {b}')
@@ -14,10 +15,10 @@ print(f'a//b = {a//b}')
 print(f'a%b = {a%b}')
 print(f'a**b = {a**b}')
 
-
 print('\n+-------------------------------------+')
 print('| 2. Rectangle Area Comparison        |')
 print('+-------------------------------------+\n')
+
 length1 = 12
 breadth1 = 8
 
@@ -28,7 +29,6 @@ print(f'length1 = 12 \nbreadth1 = 8')
 print(f'length1*breadth1 = {length1*breadth1}\n')
 print(f'length2 = 15 \nbreadth2 = 6')
 print(f'length2*breadth2 = {length1*breadth2}\n')
-
 
 print('\n+-------------------------------------+')
 print('| 3.Even or Odd                       |')
@@ -44,6 +44,7 @@ else:
 print('\n+-------------------------------------+')
 print('| 4. Swap Numbers                     |')
 print('+-------------------------------------+\n')
+
 x = 45
 y = 18
 x = x+y
@@ -67,6 +68,7 @@ else:
 print('\n+-------------------------------------+')
 print('| 6. Largest of Three Numbers         |')
 print('+-------------------------------------+\n')
+
 a = 78
 b = 92
 c = 65
@@ -81,6 +83,7 @@ else:
 print('\n+-------------------------------------+')
 print('| 7. Leap Year                        |')    
 print('+-------------------------------------+\n')
+
 year = 2028
 if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):
    print(f"{year} is a Leap Year")
@@ -268,7 +271,7 @@ print('the Number Relationship is :')
 if(a == b):
     print('a and b are equal')
 else:
-    print(f'{ f'a({a})' if a>b else f'b({b})' } number is greater')
+    print(f'{ f'a({a})' if a>b else f'b({b})' } number is greater than { f'a({a})' if a<b else f'b({b})' } ')
 
 if(a%b==0 or b%a==0):
     print(f'{ f'a({a})' if a%b==0 else f'b({b})' } multiple of { f'a ({a})' if not a%b==0 else f'b({b})' } ')

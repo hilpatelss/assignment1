@@ -1,0 +1,277 @@
+1. Circle Calculations
+
+Create:
+
+radius = 9
+
+Find:
+
+Diameter
+Circumference (π = 3.14)
+Area
+Whether the area is greater than 200.
+2. Product Price Calculator
+
+Create:
+
+price = 850
+quantity = 7
+gst = 18
+
+Determine:
+
+Total price
+GST amount
+Final bill
+Whether the customer receives free delivery (bill > 5000).
+3. Temperature Analyzer
+
+Create:
+
+temperature = 38
+
+Determine whether the temperature is:
+
+Freezing
+Cold
+Normal
+Hot
+Very Hot
+4. Speed Checker
+
+Create:
+
+distance = 240
+time = 4
+
+Find:
+
+Speed
+Whether the vehicle is overspeeding (speed > 60).
+5. ATM Withdrawal
+
+Create:
+
+balance = 12000
+withdraw = 3500
+minimum_balance = 2000
+
+Determine:
+
+Whether withdrawal is allowed.
+Remaining balance.
+Whether the account falls below minimum balance.
+6. Cricket Match Result
+
+Create:
+
+team_a = 2780
+team_b = 261
+
+Determine:
+
+Winning team.
+Winning margin.
+Whether the victory margin is greater than 20 runs.
+7. Student Grade Analyzer
+
+Create:
+
+marks = 83
+attendance = 91
+
+Determine:
+
+Grade (A/B/C/D/F)
+Whether eligible for scholarship (Grade A and attendance ≥ 90).
+8. Mobile Recharge Offer
+
+Create:
+
+recharge = 699
+first_recharge = False
+
+Apply:
+
+25% discount if first recharge.
+15% discount if recharge ≥ 599.
+Otherwise no discount.
+
+Display:
+
+Discount
+Final amount
+9. Password Strength Checker
+
+Create:
+
+password = "Python@123"
+length = len(password)
+
+Determine whether the password:
+
+Has at least 8 characters.
+Contains numbers.
+Contains uppercase letters.
+Is considered Strong or Weak.
+10. Fuel Efficiency
+
+Create:
+
+fuel = 32
+distance = 576
+
+Find:
+
+Mileage
+Whether mileage is above 18 km/L.
+11. Bank Interest Calculator
+
+Create:
+
+principal = 85000
+rate = 7.5
+years = 4
+
+Find:
+
+Simple Interest
+Total Amount
+Whether interest exceeds ₹20,000.
+12. Laptop Purchase
+
+Create:
+
+price = 76000
+student = True
+festival_offer = True
+
+Apply:
+
+15% discount if both student and festival offer.
+10% if only student.
+8% if only festival offer.
+Otherwise no discount.
+
+Display final price.
+
+13. Employee Overtime
+
+Create:
+
+hours = 54
+hourly_salary = 420
+
+Determine:
+
+Regular hours
+Overtime hours
+Overtime payment (1.5× hourly salary)
+Total salary
+14. Movie Ticket Booking
+
+Create:
+
+age = 16
+weekend = True
+ticket_price = 250
+
+Determine:
+
+Child discount (30%)
+Adult ticket
+Weekend surcharge (10%)
+Final ticket price
+15. Number Property Checker
+
+Create:
+
+num = 126
+
+Determine whether it is:
+
+Positive
+Even
+Divisible by 2, 3, and 7
+A multiple of 9
+Greater than 100
+16. Inventory Status
+
+Create:
+
+stock = 18
+minimum_stock = 25
+incoming = 20
+
+Determine:
+
+Current shortage
+Stock after delivery
+Whether stock becomes sufficient.
+17. Identity and Membership
+
+Create:
+
+fruits = ["Apple", "Mango", "Orange", "Banana"]
+
+fruit = "Mango"
+
+Determine:
+
+Whether the fruit exists in the list.
+Whether "Grapes" exists.
+Compare:
+a = [1,2,3]
+b = [1,2,3]
+c = a
+
+Check:
+
+a == b
+a is b
+a is c
+18. Electricity Consumption
+
+Create:
+
+units = 245
+rate = 7.25
+
+Determine:
+
+Total bill
+10% surcharge if bill exceeds ₹1500
+Final payable amount
+19. Car Loan EMI Eligibility
+
+Create:
+
+salary = 82000
+age = 29
+credit_score = 760
+existing_loan = False
+
+Determine:
+
+Loan eligibility.
+Whether premium interest rate applies (credit score ≥ 750).
+Reason if rejected.
+20. Company Annual Appraisal
+
+Create:
+
+employee = "Riya"
+salary = 72000
+experience = 8
+rating = 4.8
+projects = 11
+attendance = 97
+
+Determine:
+
+Promotion eligibility
+Bonus percentage
+Bonus amount
+Revised salary
+Whether the employee receives the Employee of the Year award
+Whether a special performance reward should be given based on experience, projects, and attendance
