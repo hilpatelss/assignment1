@@ -1,0 +1,77 @@
+Group 5
+Rehan Kureshi
+Yash Prajapati
+Neha Ambedkar
+Pathan Arbaz
+
+🎬 Group 5 Challenge: Netflix Content Strategy (Genre & Rating Analysis)
+🎯 Objective
+
+You are a Content Strategy Analyst at Netflix.
+Your job is to analyze content data and help Netflix decide:
+👉 What type of content to produce more?
+
+📊 Part 1: Excel (Content Analysis)
+🔍 Step 1: Understand Dataset
+
+Columns may include:
+
+Title
+Genre
+Release Year
+Rating (IMDb / Netflix)
+Duration
+Country
+Type (Movie/TV Show)
+📈 Step 2: Core Analysis (Must Do)
+Which genre has highest number of titles?
+Which genre has highest average rating?
+Movie vs TV Show → which performs better?
+Trend of content release over years
+Top 10 highest-rated shows/movies
+Which country produces most content?
+📊 Step 3: Visualization (Make it look like Netflix dashboard 🔥)
+
+Create:
+
+Bar chart → Genre vs Count
+Bar/Column → Genre vs Avg Rating
+Line chart → Content over years
+Pie chart → Movie vs TV split
+
+👉 Clean + aesthetic matters here
+
+🧠 Step 4: Strategic Insights (THIS IS THE GAME🔥)
+
+They must answer:
+
+Which genre should Netflix invest in MORE?
+Are popular genres also highly rated?
+Is quantity > quality or vice versa?
+Should Netflix focus more on Movies or Series?
+📝 Part 2: Word (Strategy Report)
+Structure:
+Introduction
+About Netflix dataset
+Objective
+Content Overview
+Genre distribution
+Content type
+Key Insights
+High-performing genres
+Weak areas
+Strategic Recommendations (MOST IMPORTANT🔥)
+Invest in which genres
+Improve which content
+Focus on which countries
+Conclusion
+🎤 Part 3: PowerPoint (Executive Pitch)
+Slides:
+Title Slide
+Objective
+Content Overview
+Key Insights
+Strategy Recommendations
+Final Decision
+
+👉 Think: Pitching to Netflix CEO

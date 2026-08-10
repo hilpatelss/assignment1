@@ -1,0 +1,235 @@
+1. Sales Classification
+Display the Order ID, Product Name, and Sales. Create a new column named Sales_Category using a CASE statement to classify each sale as:
+
+Low Sales
+Medium Sales
+High Sales
+
+2. Profit Analysis
+Display the Order ID, Product Name, Sales, and Profit. Create a new column named Profit_Status that indicates whether the order resulted in a profit, loss, or no profit.
+
+3. Discount Category
+Display the Product Name and Discount. Use a CASE statement to categorize the discount into:
+
+No Discount
+Low Discount
+Medium Discount
+High Discount
+
+4. Shipping Priority
+Display the Order ID and Ship Mode. Create a new column called Shipping_Priority that classifies each shipping mode as:
+
+Fastest
+Fast
+Moderate
+Slow
+
+5. Order Size
+Display the Order ID, Product Name, and Quantity. Create a new column named Order_Size that categorizes orders as:
+
+Single Item
+Small Order
+Medium Order
+Bulk Order
+
+6. Customer Type Description
+Display the Customer Name and Segment. Create a new column named Customer_Type that provides a descriptive label for each customer segment.
+
+7. Product Category Description
+Display the Product Name and Category. Use a CASE statement to create a new column called Category_Description that gives a meaningful description for each category.
+
+8. Regional Code
+Display the State and Region. Create a new column named Region_Code that assigns a short code based on the region.
+
+9. Order Performance
+Display the Order ID, Sales, and Profit. Create a new column called Performance that classifies each order as:
+
+Excellent
+Good
+Average
+Needs Improvement
+
+Use appropriate conditions based on both Sales and Profit.
+
+10. Profit Margin Rating
+Calculate the Profit Margin (%) using the available Sales and Profit columns. Then use a CASE statement to classify each order into:
+
+Loss Making
+Low Margin
+Good Margin
+Excellent Margin
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Sales Classification
+SELECT
+    [Order ID],
+    [Product Name],
+    Sales,
+    CASE
+        WHEN Sales < 100 THEN 'Low Sales'
+        WHEN Sales BETWEEN 100 AND 500 THEN 'Medium Sales'
+        ELSE 'High Sales'
+    END AS Sales_Category
+FROM Orders;
+
+2. Profit Analysis
+SELECT
+    [Order ID],
+    [Product Name],
+    Sales,
+    Profit,
+    CASE
+        WHEN Profit > 0 THEN 'Profit'
+        WHEN Profit = 0 THEN 'No Profit'
+        ELSE 'Loss'
+    END AS Profit_Status
+FROM Orders;
+
+3. Discount Category
+SELECT
+    [Product Name],
+    Discount,
+    CASE
+        WHEN Discount = 0 THEN 'No Discount'
+        WHEN Discount <= 0.10 THEN 'Low Discount'
+        WHEN Discount <= 0.30 THEN 'Medium Discount'
+        ELSE 'High Discount'
+    END AS Discount_Category
+FROM Orders;
+
+4. Shipping Priority
+SELECT
+    [Order ID],
+    [Ship Mode],
+    CASE
+        WHEN [Ship Mode] = 'Same Day' THEN 'Fastest'
+        WHEN [Ship Mode] = 'First Class' THEN 'Fast'
+        WHEN [Ship Mode] = 'Second Class' THEN 'Moderate'
+        ELSE 'Slow'
+    END AS Shipping_Priority
+FROM Orders;
+
+5. Order Size
+SELECT
+    [Order ID],
+    [Product Name],
+    Quantity,
+    CASE
+        WHEN Quantity = 1 THEN 'Single Item'
+        WHEN Quantity BETWEEN 2 AND 3 THEN 'Small Order'
+        WHEN Quantity BETWEEN 4 AND 6 THEN 'Medium Order'
+        ELSE 'Bulk Order'
+    END AS Order_Size
+FROM Orders;
+
+6. Customer Type Description
+SELECT
+    [Customer Name],
+    Segment,
+    CASE
+        WHEN Segment = 'Consumer' THEN 'Individual Customer'
+        WHEN Segment = 'Corporate' THEN 'Business Customer'
+        WHEN Segment = 'Home Office' THEN 'Home Office Customer'
+    END AS Customer_Type
+FROM Orders;
+
+7. Product Category Description
+SELECT
+    [Product Name],
+    Category,
+    CASE
+        WHEN Category = 'Furniture' THEN 'Home Products'
+        WHEN Category = 'Office Supplies' THEN 'Office Products'
+        WHEN Category = 'Technology' THEN 'Electronic Products'
+    END AS Category_Description
+FROM Orders;
+
+8. Regional Code
+SELECT
+    State,
+    Region,
+    CASE
+        WHEN Region = 'East' THEN 'E'
+        WHEN Region = 'West' THEN 'W'
+        WHEN Region = 'Central' THEN 'C'
+        WHEN Region = 'South' THEN 'S'
+    END AS Region_Code
+FROM Orders;
+
+9. Order Performance
+SELECT
+    [Order ID],
+    Sales,
+    Profit,
+    CASE
+        WHEN Sales > 500 AND Profit > 100 THEN 'Excellent'
+        WHEN Sales > 300 AND Profit > 0 THEN 'Good'
+        WHEN Profit > 0 THEN 'Average'
+        ELSE 'Needs Improvement'
+    END AS Performance
+FROM Orders;
+
+10. Profit Margin Rating
+SELECT
+    [Order ID],
+    Sales,
+    Profit,
+    (Profit * 100.0 / Sales) AS Profit_Margin,
+    CASE
+        WHEN (Profit * 100.0 / Sales) < 0 THEN 'Loss Making'
+        WHEN (Profit * 100.0 / Sales) <= 10 THEN 'Low Margin'
+        WHEN (Profit * 100.0 / Sales) <= 20 THEN 'Good Margin'
+        ELSE 'Excellent Margin'
+    END AS Margin_Rating
+FROM Orders;
+
+Note: 100.0 is used instead of 100 to ensure SQL Server performs decimal division rather than integer division.

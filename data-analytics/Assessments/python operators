@@ -1,0 +1,258 @@
+1. Basic Arithmetic Operations
+
+Create two variables:
+
+a = 25
+b = 7
+
+Display the results of:
+
+Addition
+Subtraction
+Multiplication
+Division
+Floor Division
+Modulus
+Exponentiation
+
+2. Rectangle Area Comparison
+
+Create two rectangles:
+
+length1 = 12
+breadth1 = 8
+
+length2 = 15
+breadth2 = 6
+
+Find the area of both rectangles and determine:
+
+Which rectangle has the larger area.
+Whether both have the same area.
+
+3. Even or Odd
+
+Create a variable:
+
+num = 57
+
+Determine whether the number is even or odd using operators.
+
+4. Swap Numbers
+
+Create:
+
+x = 45
+y = 18
+
+Swap the values without using a third variable.
+
+5. Student Eligibility
+
+Create:
+
+age = 19
+percentage = 72
+
+Determine whether the student is eligible for admission if:
+
+Age ≥ 17
+Percentage ≥ 60
+
+6. Largest of Three Numbers
+
+Create:
+
+a = 78
+b = 92
+c = 65
+
+Determine the largest number using comparison operators.
+
+7. Leap Year
+
+Create:
+
+year = 2028
+
+Determine whether the year is a leap year.
+
+8. Electricity Bill Discount
+
+Create:
+
+bill = 6400
+premium_customer = True
+
+Apply:
+
+15% discount if bill > 5000 OR customer is premium.
+Otherwise no discount.
+
+Display the final bill.
+
+9. Voting Eligibility
+
+Create:
+
+age = 22
+citizen = True
+
+Determine whether the person is eligible to vote.
+
+10. Number Classification
+
+Create:
+
+num = -45
+
+Determine whether it is:
+
+Positive
+Negative
+Zero
+
+Also check whether it is divisible by both 3 and 5.
+
+11. Salary Bonus
+
+Create:
+
+salary = 50000
+experience = 6
+rating = 4
+
+Calculate bonus:
+
+20% if experience > 5 AND rating ≥ 4
+10% if experience > 3 AND rating ≥ 3
+Otherwise 5%
+
+Display final salary.
+
+12. Login Verification
+
+Create:
+
+username = "admin"
+password = "python123"
+
+Verify login credentials using comparison operators.
+
+13. Triangle Checker
+
+Create:
+
+a = 8
+b = 8
+c = 8
+
+Determine:
+
+Whether a triangle is possible.
+If yes, identify the triangle type.
+
+14. Shopping Discount
+
+Create:
+
+purchase = 6200
+member = False
+
+Apply:
+
+20% if purchase > 5000 and member
+10% if purchase > 5000
+5% if purchase > 2000
+Otherwise no discount
+
+Display the final payable amount.
+
+15. Divisibility Checker
+
+Create:
+
+num = 84
+
+Determine whether it is:
+
+Divisible by both 2 and 7
+Only by 2
+Only by 7
+Neither
+
+16. Bitwise Operations
+
+Create:
+
+a = 25
+b = 18
+
+Display:
+
+AND
+OR
+XOR
+NOT
+Left Shift (2)
+Right Shift (1)
+
+17. Permission Checker
+
+Create:
+
+is_admin = False
+is_staff = True
+subscription = True
+
+Determine the access level:
+
+Full Access
+Partial Access
+Limited Access
+No Access
+
+18. Loan Approval
+
+Create:
+
+salary = 55000
+credit_score = 720
+existing_loan = False
+
+Approve or reject the loan.
+Also display the reason if rejected.
+
+19. Number Relationship Analyzer
+
+Create:
+
+a = 36
+b = 12
+
+Determine:
+
+Which number is greater.
+Whether both are equal.
+Whether one is a multiple of the other.
+Whether both are even.
+Whether both are odd.
+Whether exactly one is even.
+
+20. Employee Performance Evaluation
+
+Create:
+
+employee = "Aman"
+salary = 68000
+experience = 7
+rating = 5
+attendance = 95
+
+Determine:
+
+Promotion eligibility
+Bonus percentage
+Bonus amount
+Final salary
+Whether the employee is a Star Performer

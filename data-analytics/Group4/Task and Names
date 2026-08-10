@@ -1,0 +1,80 @@
+Group 4
+Dalal Aman Khan
+Makadiya Anandi
+Gandhi Manthan
+Neel
+
+⛽ Group 4 Challenge: Global Fuel Price Trends (1970–2026)
+🎯 Objective
+
+You are hired as an Energy Data Analyst.
+Your job is to analyze fuel price trends and uncover how global events impact prices.
+
+📊 Part 1: Excel (Data Analysis + Trends)
+🔍 Step 1: Understand the Dataset
+
+Typical columns:
+
+Year (1970–2026)
+Country
+Fuel Type (Petrol, Diesel, etc.)
+Price
+📈 Step 2: Core Analysis (Must Do)
+How have fuel prices changed from 1970 to 2026?
+Identify highest and lowest price years
+Compare fuel prices across:
+Countries
+Fuel types
+Which country has the highest average fuel price?
+Find decade-wise trends
+Calculate percentage increase over time
+⚠️ Step 3: Event-Based Analysis (THIS IS GOLD 🔥)
+
+Connect price spikes/drops with real-world events:
+
+Oil crises (1970s)
+Wars / geopolitical tensions
+Economic recessions
+COVID-19 impact
+
+👉 They must not just show data — explain WHY changes happened
+
+📊 Step 4: Dashboard
+
+Must include:
+
+KPI Cards → Avg Price, Max Price, Growth %
+Line Chart → Price trend over time
+Country comparison chart
+Fuel type comparison
+Slicers → Country, Fuel Type
+
+👉 Should look like a policy decision dashboard
+
+📝 Part 2: Word (Analytical Report)
+Structure:
+Introduction
+Dataset + Objective
+Historical Trends
+Long-term fuel price movement
+Key Observations
+Major spikes/drops
+Event-Based Analysis
+Link with global events
+Country Comparison
+Expensive vs cheap fuel regions
+Recommendations
+For government / businesses
+Conclusion
+🎤 Part 3: PowerPoint (Executive Briefing)
+Slides:
+Title Slide
+Objective
+Historical Trend
+Key Insights
+Event-Based Explanation
+Country Comparison
+Recommendations
+Conclusion
+
+👉 This should feel like a presentation to policymakers or CEOs

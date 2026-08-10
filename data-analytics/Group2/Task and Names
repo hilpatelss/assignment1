@@ -1,0 +1,79 @@
+Group 2
+Milan Sindhav
+Makadiya Disha
+Yash Patel
+Pruthviraj Daiya
+
+🧠 Group 2 Challenge: SuperStore Sales Analytics
+🎯 Objective
+
+You are a Business Analyst working for a retail chain (SuperStore).
+Your goal is to analyze sales data and improve profitability & decision-making.
+
+📊 Part 1: Excel (Analysis + Insights)
+🔍 Step 1: Understand the Dataset
+
+Columns may include:
+
+Order Date, Ship Date
+Region, State, City
+Category, Sub-Category
+Sales, Profit, Quantity
+Customer Segment
+📈 Step 2: Key Analysis (Must Do)
+
+Answer these business questions:
+
+Which region generates the highest sales and profit?
+Which category & sub-category are most profitable?
+Identify loss-making products (very important 🔥)
+Monthly sales vs profit trend
+Which customer segment contributes the most?
+Find top 10 customers by sales
+Which state/city needs improvement?
+⚠️ Step 3: Deep Insights (This is where winners stand out)
+High sales but low profit → WHY?
+Are discounts affecting profit?
+Any region where sales are high but losses exist?
+Which sub-category should be discontinued or improved?
+📊 Step 4: Dashboard (Must be powerful)
+
+Include:
+
+KPI Cards → Sales, Profit, Orders
+Region-wise performance
+Category/Sub-category charts
+Profit vs Sales comparison
+Filters (Slicers): Region, Segment, Category
+
+👉 This should feel like a management dashboard
+
+📝 Part 2: Word (Business Report)
+Structure:
+Introduction
+About SuperStore dataset
+Objective
+Data Analysis Summary
+What you explored
+Key Insights (Important🔥)
+Example:
+“Technology category gives highest profit”
+“Furniture category causing losses”
+Problem Areas
+Loss-making regions/products
+Recommendations
+Reduce discounts
+Focus on profitable segments
+Improve logistics in weak regions
+Conclusion
+🎤 Part 3: PowerPoint
+Suggested Slides (6–8):
+Title Slide
+Business Objective
+Key Metrics Overview
+Insights (Charts)
+Problem Areas
+Recommendations
+Conclusion
+
+👉 Make it boardroom-level presentation, not school-level.

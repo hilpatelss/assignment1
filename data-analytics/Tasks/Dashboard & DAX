@@ -1,0 +1,142 @@
+📊 POWER BI DASHBOARD QUESTIONS (SUPERSTORE)
+
+1.
+
+Create KPI cards to show:
+
+Total Sales
+Total Profit
+Total Quantity
+
+2.
+
+Create a line chart showing monthly sales trend using Order Date hierarchy (Year → Month).
+
+3.
+
+Create a clustered bar chart to compare Sales and Profit across Regions.
+
+4.
+
+Create a donut chart showing percentage contribution of each Category to total Sales.
+
+5.
+
+Create a bar chart showing Profit by Sub-Category, sorted in descending order. Highlight loss-making sub-categories.
+
+6.
+
+Create a Top N visual to display Top 10 Products by Sales.
+
+7.
+
+Create a bar chart to display Bottom 10 Products by Profit (loss-making products).
+
+8.
+
+Create a scatter plot to analyze relationship between Discount and Profit.
+
+9.
+
+Create a map visualization showing State-wise Sales and Profit.
+
+10.
+
+Create a clustered column chart to compare Sales across Customer Segments.
+
+11.
+
+Create a matrix showing:
+
+Rows: Region
+Columns: Category
+Values: Sales and Profit
+
+12.
+
+Create a stacked column chart to analyze Sales by Ship Mode across Regions.
+
+13.
+
+Create a table showing Top 10 Customers by Sales with Customer Name and Sales.
+
+14.
+
+Create a line chart showing Year-wise Sales Growth.
+
+15.
+
+Create a scatter plot showing Sales vs Profit at Product level.
+
+⚡ DAX + KPI TASK-BASED QUESTIONS
+
+16.
+
+Create a measure to calculate Total Sales and display it in a KPI card.
+
+17.
+
+Create a measure to calculate Total Profit and display it in a KPI card.
+
+18.
+
+Create a measure to calculate Profit Margin (%) and display it in a KPI card.
+
+19.
+
+Create a measure to calculate Average Discount and display it in a card.
+
+20.
+
+Create a measure to calculate Sales per Customer using distinct customer count.
+
+21.
+
+Create a measure to calculate Year-to-Date (YTD) Sales and display it in a KPI.
+
+22.
+
+Create a measure to calculate Previous Year Sales.
+
+Hint - Previous Year Sales = 
+CALCULATE([Total Sales], SAMEPERIODLASTYEAR('Superstore'[Order Date]))
+
+23.
+
+Create a measure to calculate Growth % compared to Previous Year.
+
+24.
+
+Create a dynamic title using DAX that updates based on selected Region.
+
+25.
+
+Create a measure to identify Top Performing Region based on Sales.
+
+🎯 INTERACTIVE DASHBOARD TASKS
+
+26.
+
+Add slicers for:
+
+Region
+Category
+Order Date
+27.
+
+Enable drill-down in visuals using Date hierarchy (Year → Quarter → Month).
+
+28.
+
+Create a drill-through page for Product-level analysis.
+
+29.
+
+Create a tooltip page showing Sales and Profit details for hovered data points.
+
+30.
+
+Apply conditional formatting to highlight:
+
+High profit (green)
+Loss (red)

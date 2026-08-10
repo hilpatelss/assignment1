@@ -1,0 +1,122 @@
+String Functions
+1.
+
+Display the word 'hello' in uppercase.
+
+2.
+
+Display the word 'WELCOME' in lowercase.
+
+3.
+
+Find the length of the word 'Microsoft'.
+
+4.
+
+Display the first 3 letters of 'Ahmedabad'.
+
+5.
+
+Display the last 4 letters of 'Database'.
+
+6.
+
+Extract the word 'SQL' from 'SQL Server'.
+
+7.
+
+Combine 'John' and 'Smith' into one value.
+
+8.
+
+Replace 'SQL' with 'SSMS' in 'SQL Server'.
+
+9.
+
+Find the position of 'S' in 'SQL Server'.
+
+10.
+
+Reverse the word 'HELLO'.
+
+11.
+
+Remove spaces from the beginning of ' SQL'.
+
+12.
+
+Remove spaces from the end of 'SQL '.
+
+13.
+
+Remove spaces from both sides of ' SQL '.
+
+14.
+
+Display only the first character of 'Database'.
+
+15.
+
+Display only the last character of 'Database'.
+
+Number Functions
+
+16.
+
+Find the absolute value of -50.
+
+17.
+
+Round 25.678 to 2 decimal places.
+
+18.
+
+Round 25.678 to 1 decimal place.
+
+19.
+
+Find the ceiling value of 12.3.
+
+20.
+
+Find the floor value of 12.9.
+
+21.
+
+Find the square of 5.
+
+22.
+
+Find the cube of 3.
+
+23.
+
+Find the square root of 64.
+
+24.
+
+Find the sign of -20.
+
+25.
+
+Find the sign of 25.
+
+26.
+
+Find the sign of 0.
+
+27.
+
+Display the value of π.
+
+28.
+
+Generate a random number using RAND().
+
+29.
+
+Round 99.99 to the nearest whole number.
+
+30.
+
+Find the absolute value of -150.

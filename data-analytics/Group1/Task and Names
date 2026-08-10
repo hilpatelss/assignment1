@@ -1,0 +1,75 @@
+Group 1
+Sujal Bhavsar
+Dhruv Desai
+Neha Modi
+Rudra
+
+🧠 Group 1 Challenge: E-Commerce Data Analysis Project
+🎯 Objective
+
+You are hired as a Data Analyst for an e-commerce company.
+Your job is to analyze a messy dataset and present clear business insights + recommendations.
+
+📊 Part 1: Excel (Data Cleaning + Analysis)
+🔧 Step 1: Data Cleaning
+
+Your dataset is messy — fix it like a pro:
+
+Remove duplicates
+Handle missing values (fill/remove logically)
+Standardize formats (dates, currency, text)
+Fix inconsistent category names
+Remove extra spaces (TRIM)
+📈 Step 2: Data Analysis
+
+Use formulas + Pivot Tables:
+
+Key Questions to Answer:
+
+What is the total revenue?
+Which product category gives highest sales?
+Top 5 best-selling products
+Which city/region performs best?
+Monthly sales trend
+Average order value
+Identify low-performing products
+📊 Step 3: Dashboard (Important🔥)
+
+Create an interactive dashboard using:
+
+Charts (Bar, Line, Pie)
+Slicers (for category/date)
+KPI Cards (Revenue, Orders, Avg Value)
+
+👉 Keep it clean, visual, and decision-focused.
+
+📝 Part 2: Word (Business Report)
+
+Create a professional report (2–4 pages):
+
+Structure:
+Introduction
+About dataset
+Objective
+Data Cleaning Process
+What issues you found
+How you fixed them
+Key Insights
+Bullet points with explanation
+Business Recommendations
+Example:
+Increase focus on top category
+Improve low-performing products
+Target best-performing region
+Conclusion
+🎤 Part 3: PowerPoint (Presentation)
+6–8 Slides:
+Title Slide
+Problem Statement
+Data Cleaning Approach
+Key Insights (Charts)
+Dashboard Snapshot
+Recommendations
+Conclusion
+
+👉 Keep slides visual, not text-heavy

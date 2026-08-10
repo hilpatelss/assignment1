@@ -220,16 +220,7 @@ Determine:
 
 Whether the fruit exists in the list.
 Whether "Grapes" exists.
-Compare:
-a = [1,2,3]
-b = [1,2,3]
-c = a
 
-Check:
-
-a == b
-a is b
-a is c
 18. Electricity Consumption
 
 Create:
